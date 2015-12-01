@@ -1,6 +1,5 @@
 Welkom op de GitDemo wiki!
 
-
 Belangrijke git commands:
 
 
@@ -16,7 +15,9 @@ _Zet allen (.) of specifieke (filenames gescheiden door komma) bestanden in de i
 
 _Bekijk welke bestanden allemaal gaan worden commit, laat ook zien hoeveel regels er zijn verandert/toegevoegd/verwijdert_
 
-Git commit
+**Git commit**
+
+_Sla de verandering lokaal op (Hierna komt een prompt om een bericht toe te voegen)_
 
 Git commit -m "Descriptive message"
 
