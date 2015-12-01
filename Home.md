@@ -33,9 +33,11 @@ _Haal de remote veranderingen op en probeert deze meteen te integreren (Veroorza
 
 **Git push**
 
-_Zet alle commits die je heb gemaakt op de online repo_
+_Zet alle lokale commits die je heb gemaakt op de online repo_
 
-Git push --set-upstream origin New_branch_name
+**Git push --set-upstream origin New_branch_name**
+
+_Zet alle lokale commits die je heb gemaakt in een nieuwe branch online_
 
 Git checkout Branch_name
 
