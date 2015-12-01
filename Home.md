@@ -1,4 +1,4 @@
-Welcome to the GitDemo wiki!
+Welkom op de GitDemo wiki!
 
 
 Important git commands:
