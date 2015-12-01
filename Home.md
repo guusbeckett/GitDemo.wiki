@@ -31,7 +31,9 @@ _Haal de remote veranderingen en branches op zonder deze meteen te integreren_
 
 _Haal de remote veranderingen op en probeert deze meteen te integreren (Veroorzaakt mogelijk merge conflicts)_
 
-Git push
+**Git push**
+
+_Zet alle commits die je heb gemaakt op de online repo_
 
 Git push --set-upstream origin New_branch_name
 
