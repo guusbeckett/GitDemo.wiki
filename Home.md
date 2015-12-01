@@ -19,7 +19,9 @@ _Bekijk welke bestanden allemaal gaan worden commit, laat ook zien hoeveel regel
 
 _Sla de verandering lokaal op (Hierna komt een prompt om een bericht toe te voegen)_
 
-Git commit -m "Descriptive message"
+**Git commit -m "Descriptive message"**
+
+_Sla de veranderingen lokaal op en deze keer met een bericht er meteen bij_
 
 Git fetch 
 
