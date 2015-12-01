@@ -23,7 +23,9 @@ _Sla de verandering lokaal op (Hierna komt een prompt om een bericht toe te voeg
 
 _Sla de veranderingen lokaal op en deze keer met een bericht er meteen bij_
 
-Git fetch 
+**Git fetch**
+
+_Haal de remote veranderingen en branches op zonder deze meteen te integreren_
 
 Git pull
 
