@@ -27,7 +27,9 @@ _Sla de veranderingen lokaal op en deze keer met een bericht er meteen bij_
 
 _Haal de remote veranderingen en branches op zonder deze meteen te integreren_
 
-Git pull
+**Git pull**
+
+_Haal de remote veranderingen op en probeert deze meteen te integreren (Veroorzaakt mogelijk merge conflicts)_
 
 Git push
 
