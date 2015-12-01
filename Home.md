@@ -43,9 +43,7 @@ _Zet alle lokale commits die je heb gemaakt in een nieuwe branch online_
 
 _Verander lokaal naar branch Branch_name_
 
-Git checkout -b New_branch_name
+**Git checkout -b New_branch_name**
 
+_Verander lokaal naar een nieuwe branch_
 
-
-
-Git push -f
