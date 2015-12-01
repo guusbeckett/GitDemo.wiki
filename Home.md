@@ -26,9 +26,9 @@ Git pull
 
 Git push
 
-Git checkout "Branch_name"
+Git checkout Branch_name
 
-Git checkout -b "New_branch_name"
+Git checkout -b New_branch_name
 
 
 
