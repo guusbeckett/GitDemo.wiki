@@ -5,9 +5,11 @@ Important git commands:
 
 
 Git clone "url"
+
 _Verkrijg een lokale kopie voor op jouw apparaat_
 
 Git add [.|file_name.*]
+
 _Zet allen (.) of specifieke (filenames gescheiden door komma) bestanden in de index_
 
 Git status
