@@ -1,6 +1,6 @@
-Welcome to the GitDemo wiki!
+Welcome to the GitDemo wiki! \n
 
-Important git commands:
+Important git commands: \n
 
 Git clone "url"
 Git add [.|file_name.*]
