@@ -12,7 +12,9 @@ _Verkrijg een lokale kopie voor op jouw apparaat_
 
 _Zet allen (.) of specifieke (filenames gescheiden door komma) bestanden in de index_
 
-Git status
+**Git status**
+
+_Bekijk welke bestanden allemaal gaan worden commit, laat ook zien hoeveel regels er zijn verandert/toegevoegd/verwijdert_
 
 Git commit
 
