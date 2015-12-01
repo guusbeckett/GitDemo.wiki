@@ -26,6 +26,8 @@ Git pull
 
 Git push
 
+Git push --set-upstream origin New_branch_name
+
 Git checkout Branch_name
 
 Git checkout -b New_branch_name
