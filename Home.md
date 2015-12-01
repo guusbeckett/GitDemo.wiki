@@ -1,7 +1,7 @@
 Welkom op de GitDemo wiki!
 
 
-Important git commands:
+Belangrijke git commands:
 
 
 Git clone "url"
